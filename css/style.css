@@ -1,0 +1,689 @@
+/* RESET */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  background:#050505;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+.navbar{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  padding:22px 4%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:1000;
+}
+
+.logo{
+  font-family:'Orbitron', sans-serif;
+  font-size:1.7rem;
+  color:#00E5FF;
+  letter-spacing:1px;
+}
+
+.navbar ul{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  list-style:none;
+}
+
+.navbar a{
+  text-decoration:none;
+  color:white;
+  font-size:0.72rem;
+  letter-spacing:1px;
+  transition:0.3s ease;
+}
+
+.navbar a:hover{
+  color:#00E5FF;
+}
+
+/* HERO */
+
+.hero{
+  min-height:85vh;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:100px 6%;
+  gap:50px;
+  position:relative;
+  overflow:hidden;
+}
+
+.hero-content{
+  max-width:540px;
+  z-index:2;
+}
+
+.small-text{
+  color:#00E5FF;
+  letter-spacing:4px;
+  margin-bottom:20px;
+  font-size:0.8rem;
+}
+
+.hero-content h2{
+  font-family:'Orbitron', sans-serif;
+  font-size:4.5rem;
+  line-height:1;
+  margin-bottom:25px;
+}
+
+.hero-description{
+  color:#9c9c9c;
+  line-height:1.9;
+  max-width:500px;
+  margin-bottom:35px;
+  font-size:0.95rem;
+}
+
+/* BUTTONS */
+
+.hero-buttons{
+  display:flex;
+  gap:16px;
+}
+
+.primary-btn,
+.secondary-btn{
+  text-decoration:none;
+  padding:14px 28px;
+  border-radius:50px;
+  transition:0.3s ease;
+  letter-spacing:1px;
+  font-size:0.8rem;
+}
+
+.primary-btn{
+  background:#00E5FF;
+  color:black;
+  font-weight:600;
+  box-shadow:0 0 20px rgba(0,229,255,0.4);
+}
+
+.primary-btn:hover{
+  transform:translateY(-5px);
+}
+
+.secondary-btn{
+  border:1px solid rgba(255,255,255,0.2);
+  color:white;
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(12px);
+}
+
+.secondary-btn:hover{
+  background:white;
+  color:black;
+}
+
+/* HERO IMAGE */
+
+.hero-image{
+  position:relative;
+  z-index:2;
+}
+
+.hero-image img{
+  width:420px;
+  max-width:100%;
+  object-fit:contain;
+  filter:drop-shadow(0 0 40px rgba(0,229,255,0.25));
+}
+
+/* GLOW EFFECT */
+
+.glow{
+  position:absolute;
+  border-radius:50%;
+  filter:blur(120px);
+  opacity:0.25;
+}
+
+.glow-1{
+  width:300px;
+  height:300px;
+  background:#00E5FF;
+  top:-100px;
+  right:-100px;
+}
+
+.glow-2{
+  width:260px;
+  height:260px;
+  background:#7B61FF;
+  bottom:-100px;
+  left:-100px;
+}
+
+/* STATS */
+
+.stats-section{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+  padding:30px 6% 80px;
+}
+
+.stat-card{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.08);
+  backdrop-filter:blur(20px);
+  padding:30px;
+  border-radius:22px;
+  text-align:center;
+  transition:0.3s ease;
+}
+
+.stat-card:hover{
+  transform:translateY(-8px);
+  border-color:#00E5FF;
+}
+
+.stat-card h3{
+  font-family:'Orbitron', sans-serif;
+  font-size:2.2rem;
+  color:#00E5FF;
+  margin-bottom:10px;
+}
+
+.stat-card p{
+  color:#a3a3a3;
+  font-size:0.9rem;
+}
+
+/* SECTION TITLE */
+
+.section-title{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.section-title p{
+  color:#00E5FF;
+  letter-spacing:4px;
+  margin-bottom:12px;
+  font-size:0.8rem;
+}
+
+.section-title h2{
+  font-family:'Orbitron', sans-serif;
+  font-size:3.2rem;
+  line-height:1.1;
+}
+
+/* PROGRAMS / TRAINERS / PRICING */
+
+.programs-section,
+.trainer-section,
+.pricing-section{
+  padding:100px 6%;
+}
+
+.program-grid,
+.trainer-grid,
+.pricing-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+
+.program-card,
+.trainer-card,
+.price-card{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:22px;
+  overflow:hidden;
+  backdrop-filter:blur(20px);
+  transition:0.3s ease;
+}
+
+.program-card:hover,
+.trainer-card:hover,
+.price-card:hover{
+  transform:translateY(-8px);
+  border-color:#00E5FF;
+}
+
+.program-card img,
+.trainer-card img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+  transition:0.4s ease;
+}
+
+.program-card:hover img,
+.trainer-card:hover img{
+  transform:scale(1.05);
+}
+
+.program-card h3,
+.trainer-card h3,
+.price-card h3{
+  font-family:'Orbitron', sans-serif;
+  font-size:1.3rem;
+  margin:22px 22px 12px;
+}
+
+.program-card p,
+.price-card p,
+.trainer-card span{
+  color:#a8a8a8;
+  margin:0 22px 22px;
+  line-height:1.7;
+  font-size:0.9rem;
+}
+
+/* PRICING */
+
+.price-card{
+  padding:35px 25px;
+  text-align:center;
+}
+
+.price-card h4{
+  font-size:2.5rem;
+  color:#00E5FF;
+  margin-bottom:18px;
+}
+
+.price-card a{
+  display:inline-block;
+  margin-top:18px;
+  text-decoration:none;
+  background:#00E5FF;
+  color:black;
+  padding:12px 24px;
+  border-radius:40px;
+  font-weight:600;
+}
+
+.featured-card{
+  border:1px solid #00E5FF;
+  box-shadow:0 0 30px rgba(0,229,255,0.2);
+}
+
+/* CONTACT */
+
+.contact-section{
+  min-height:90vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:60px;
+  padding:100px 6%;
+  flex-wrap:wrap;
+}
+
+.contact-left{
+  max-width:400px;
+}
+
+.contact-left p{
+  color:#00E5FF;
+  letter-spacing:3px;
+  margin-bottom:18px;
+  font-size:0.8rem;
+}
+
+.contact-left h2{
+  font-family:'Orbitron', sans-serif;
+  font-size:3rem;
+  line-height:1.1;
+  margin-bottom:25px;
+}
+
+.contact-left span{
+  display:block;
+  margin-bottom:14px;
+  color:#a8a8a8;
+}
+
+.contact-form{
+  width:100%;
+  max-width:500px;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+  padding:16px;
+  border-radius:14px;
+  color:white;
+  outline:none;
+}
+
+.contact-form textarea{
+  height:160px;
+  resize:none;
+}
+
+.contact-form button{
+  background:#00E5FF;
+  color:black;
+  border:none;
+  padding:14px;
+  border-radius:40px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+  .hero{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .hero-buttons{
+    justify-content:center;
+  }
+
+  .hero-content h2{
+    font-size:3.5rem;
+  }
+
+  .navbar{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .navbar ul{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+}
+
+@media(max-width:768px){
+
+  .hero-content h2{
+    font-size:2.8rem;
+  }
+
+  .section-title h2{
+    font-size:2.4rem;
+  }
+
+  .hero-image img{
+    width:300px;
+  }
+
+  .hero-buttons{
+    flex-direction:column;
+  }
+}
+.ai-generator{
+  padding:100px 6%;
+  text-align:center;
+}
+
+.generator-box{
+  max-width:600px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.generator-box select,
+.generator-box button{
+  padding:18px;
+  border-radius:14px;
+  border:none;
+  background:rgba(255,255,255,0.05);
+  color:white;
+  font-size:1rem;
+}
+
+.generator-box button{
+  background:#00E5FF;
+  color:black;
+  font-weight:600;
+  cursor:pointer;
+}
+
+#workout-result{
+  margin-top:30px;
+  padding:30px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.05);
+  line-height:2;
+}
+.booking-form,
+.calculator-box{
+  max-width:500px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.booking-form input,
+.booking-form select,
+.calculator-box input{
+  padding:18px;
+  border-radius:14px;
+  border:none;
+  background:rgba(255,255,255,0.05);
+  color:white;
+}
+
+.booking-form button{
+  padding:16px;
+  border:none;
+  border-radius:40px;
+  background:#00E5FF;
+  color:black;
+  font-weight:600;
+  cursor:pointer;
+}
+/* TOOLS PAGE */
+
+.tools-section{
+
+  min-height:100vh;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(400px,1fr));
+
+  gap:30px;
+
+  padding:140px 6%;
+}
+
+.tool-card{
+
+  background:
+  rgba(255,255,255,0.05);
+
+  border:
+  1px solid rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(20px);
+
+  border-radius:30px;
+
+  padding:40px;
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:20px;
+
+  transition:0.3s ease;
+}
+
+.tool-card:hover{
+
+  border-color:#00E5FF;
+
+  transform:translateY(-8px);
+
+  box-shadow:
+  0 0 30px rgba(0,229,255,0.15);
+}
+
+.tool-card input,
+.tool-card select,
+.tool-card button{
+
+  padding:18px;
+
+  border:none;
+
+  border-radius:14px;
+
+  background:
+  rgba(255,255,255,0.05);
+
+  color:white;
+
+  font-size:0.95rem;
+}
+
+.tool-card button{
+
+  background:#00E5FF;
+
+  color:black;
+
+  font-weight:600;
+
+  cursor:pointer;
+}
+
+#workout-result,
+#calorie-result{
+
+  margin-top:20px;
+
+  padding:25px;
+
+  border-radius:18px;
+
+  background:
+  rgba(255,255,255,0.05);
+
+  line-height:2;
+}
+#workout-result ul{
+
+  text-align:left;
+
+  margin-top:20px;
+
+  padding-left:20px;
+
+  line-height:2;
+}
+
+#workout-result h3{
+
+  margin-bottom:20px;
+
+  color:#00E5FF;
+}
+/* SELECT DROPDOWN FIX */
+
+.tool-card select{
+
+  background:#111;
+
+  color:white;
+
+  outline:none;
+
+  cursor:pointer;
+}
+
+.tool-card option{
+
+  background:#0A0A0A;
+
+  color:white;
+}
+
+
+
+/* RESULT BOX STYLING */
+
+#workout-result,
+#calorie-result{
+
+  color:white;
+
+  font-size:0.95rem;
+}
+
+#workout-result h3,
+#calorie-result h3{
+
+  color:#00E5FF;
+
+  margin-bottom:15px;
+
+  font-family:'Orbitron', sans-serif;
+}
+
+
+
+/* LIST STYLING */
+
+#workout-result ul{
+
+  list-style:none;
+
+  padding-left:0;
+}
+
+#workout-result li{
+
+  margin-bottom:12px;
+
+  color:#d6d6d6;
+
+  border-bottom:
+  1px solid rgba(255,255,255,0.05);
+
+  padding-bottom:10px;
+}
+
+
+
+/* INPUT PLACEHOLDER */
+
+.tool-card input::placeholder{
+
+  color:#9a9a9a;
+}
